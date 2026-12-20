@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-19T05:53:09.465Z",
+    "generatedAt": "2026-12-20T05:50:42.040Z",
     "totalSites": 10,
     "successCount": 9,
     "errorCount": 1
@@ -95,7 +95,7 @@
       "desc": "基于本地运行",
       "type": "未知",
       "status": "error",
-      "errorMessage": "Request failed with status code 403"
+      "errorMessage": "Request failed with status code 404"
     }
   ]
 }
